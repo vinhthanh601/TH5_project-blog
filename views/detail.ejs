@@ -1,16 +1,24 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
 
+<div class="navbar">
+    <a href="/" class="logo">🌤 My Blog</a>
+</div>
+
 <div class="container">
     <div class="card">
-        <h1><%= post.title %></h1>
-        <p><%= post.content %></p>
+        <img src="https://picsum.photos/800/300?random=<%= post._id %>">
 
-        <a href="/" class="btn btn-view">← Trang chủ</a>
+        <div class="card-content">
+            <h1><%= post.title %></h1>
+            <p><%= post.content %></p>
+
+            <a href="/" class="btn btn-view">← Trang chủ</a>
+        </div>
     </div>
 </div>
 

@@ -1,27 +1,29 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
 </head>
 <body>
 
 <div class="navbar">
-    <a href="/">🌙 My Dark Blog</a>
+    <a href="/" class="logo">🌤 My Blog</a>
+    <a href="/create" class="btn btn-add">+ Viết bài</a>
 </div>
 
 <div class="container">
-
-    <a href="/create" class="btn btn-add">+ Viết bài</a>
+    <div class="grid">
 
     <% posts.forEach(post => { %>
         <div class="card">
-            <h2><%= post.title %></h2>
-            
-            <p>
-            <%= post.content ? post.content.substring(0,80) : "Không có nội dung" %>...
-            </p>
+            <img src="https://picsum.photos/400/200?random=<%= post._id %>">
 
-            <div class="actions">
+            <div class="card-content">
+                <h2><%= post.title %></h2>
+                <p>
+                <%= post.content ? post.content.substring(0,80) : "" %>...
+                </p>
+
                 <a href="/post/<%= post._id %>" class="btn btn-view">Xem</a>
                 <a href="/edit/<%= post._id %>" class="btn btn-edit">Sửa</a>
                 <a href="/delete/<%= post._id %>" class="btn btn-delete"
@@ -30,6 +32,7 @@
         </div>
     <% }) %>
 
+    </div>
 </div>
 
 </body>

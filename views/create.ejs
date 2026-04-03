@@ -1,22 +1,25 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
 
 <div class="navbar">
-    <a href="/">← Quay lại</a>
+    <a href="/" class="logo">🌤 My Blog</a>
 </div>
 
-<div class="container">
-    <form method="POST">
-        <h2>Viết bài mới</h2>
-        <input name="title" placeholder="Tiêu đề" required>
-        <textarea name="content" placeholder="Nội dung" rows="6"></textarea>
-        <button class="btn btn-add">Đăng bài</button>
-    </form>
-</div>
+<form method="POST">
+    <h2>📝 Viết bài mới</h2>
+
+    <label>Tiêu đề</label>
+    <input name="title" required>
+
+    <label>Nội dung</label>
+    <textarea name="content" required></textarea>
+
+    <button>Đăng bài</button>
+</form>
 
 </body>
 </html>

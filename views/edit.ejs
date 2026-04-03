@@ -1,18 +1,25 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
 
-<div class="container">
-    <form method="POST">
-        <h2>Chỉnh sửa bài viết</h2>
-        <input name="title" value="<%= post.title %>">
-        <textarea name="content"><%= post.content %></textarea>
-        <button class="btn btn-edit">Cập nhật</button>
-    </form>
+<div class="navbar">
+    <a href="/" class="logo">🌤 My Blog</a>
 </div>
+
+<form method="POST">
+    <h2>✏️ Chỉnh sửa bài viết</h2>
+
+    <label>Tiêu đề</label>
+    <input name="title" value="<%= post.title %>" required>
+
+    <label>Nội dung</label>
+    <textarea name="content" required><%= post.content %></textarea>
+
+    <button>Cập nhật</button>
+</form>
 
 </body>
 </html>
