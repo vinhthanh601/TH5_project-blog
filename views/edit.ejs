@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+    <form method="POST">
+        <h2>Chỉnh sửa bài viết</h2>
+        <input name="title" value="<%= post.title %>">
+        <textarea name="content"><%= post.content %></textarea>
+        <button class="btn btn-edit">Cập nhật</button>
+    </form>
+</div>
+
+</body>
+</html>
